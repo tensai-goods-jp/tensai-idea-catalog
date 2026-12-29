@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天才アイデア商品 紹介商品まとめ</title>
+<meta name="description" content="YouTube「天才アイデア商品」で紹介した珍しいアイデアグッズのまとめページ。テーマやキーワードで探せます。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <h1>天才アイデア商品<br><span>紹介商品まとめ</span></h1>
+  <p class="lead">「なにこれ？」「その手があったか」な天才グッズを、動画のテーマごとにまとめました。</p>
+  <p class="pr">PR｜本ページはAmazonアソシエイト・プログラムに参加しています。リンク経由で購入されると紹介料が発生する場合があります。Amazonのアソシエイトとして、天才アイデア商品は適格販売により収入を得ています。</p>
+</header>
+
+<main>
+  <section class="search-area" aria-label="商品検索">
+    <label class="search-label" for="search">商品を探す</label>
+    <input id="search" type="search" placeholder="キーワードで検索（例：傘、磁石、キッチン）" autocomplete="off">
+  </section>
+
+  <section class="theme-area" aria-label="テーマ一覧">
+    <h2>テーマ一覧</h2>
+    <p class="theme-note">テーマを選ぶと、その回で紹介した商品だけを表示します。</p>
+    <div id="themes" class="themes"></div>
+  </section>
+
+  <p id="count" class="count" role="status"></p>
+  <section id="grid" class="grid" aria-label="商品一覧"></section>
+  <p id="empty" class="empty" hidden>見つかりませんでした。キーワードやテーマを変えてみてください。</p>
+</main>
+
+<footer>
+  <p>YouTube <a href="https://www.youtube.com/@%E5%A4%A9%E6%89%8D%E3%82%A2%E3%82%A4%E3%83%87%E3%82%A2%E5%95%86%E5%93%81" target="_blank" rel="noopener">天才アイデア商品</a> で紹介した商品のまとめです。価格・在庫はAmazonの商品ページでご確認ください。</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
