@@ -2,6 +2,74 @@
  "tag": "tensaiidea-22",
  "episodes": [
   {
+   "id": "episode-042",
+   "theme": "動物に化けてる天才グッズ10選",
+   "youtube": "https://youtube.com/shorts/JkS4Zt4UKgU",
+   "date": "2026-12-29",
+   "products": [
+    {
+     "name": "LUNPEAR アヒルナイトライト",
+     "asin": "B0D317ZWSB",
+     "url": "https://www.amazon.co.jp/dp/B0D317ZWSB?tag=tensaiidea-22",
+     "image": "images/episode-042-01.jpg"
+    },
+    {
+     "name": "口が開くワニスリッパ",
+     "asin": "B0DFW7W3KY",
+     "url": "https://www.amazon.co.jp/dp/B0DFW7W3KY?tag=tensaiidea-22",
+     "image": "images/episode-042-02.jpg"
+    },
+    {
+     "name": "ヒツジ型アイアントイレットペーパーホルダー",
+     "asin": "B0CP966FHN",
+     "url": "https://www.amazon.co.jp/dp/B0CP966FHN?tag=tensaiidea-22",
+     "image": "images/episode-042-03.jpg"
+    },
+    {
+     "name": "セトクラフト ナマケモノ メガネスタンドケース SF-3581",
+     "asin": "B086H3QRFG",
+     "url": "https://www.amazon.co.jp/dp/B086H3QRFG?tag=tensaiidea-22",
+     "image": "images/episode-042-04.jpg"
+    },
+    {
+     "name": "パンダ型ウォーターディスペンサー",
+     "asin": "B0CF8LS4FL",
+     "url": "https://www.amazon.co.jp/dp/B0CF8LS4FL?tag=tensaiidea-22",
+     "image": "images/episode-042-05.jpg"
+    },
+    {
+     "name": "パール金属 ペンギンかき氷器 クールズ D-1323",
+     "asin": "B0856426QR",
+     "url": "https://www.amazon.co.jp/dp/B0856426QR?tag=tensaiidea-22",
+     "image": "images/episode-042-06.jpg"
+    },
+    {
+     "name": "limande サメ寝袋 着る毛布",
+     "asin": "B0CLZMBW3Q",
+     "url": "https://www.amazon.co.jp/dp/B0CLZMBW3Q?tag=tensaiidea-22",
+     "image": "images/episode-042-07.jpg"
+    },
+    {
+     "name": "Kouizam 猫型人感センサーライト",
+     "asin": "B0DN5SWCRM",
+     "url": "https://www.amazon.co.jp/dp/B0DN5SWCRM?tag=tensaiidea-22",
+     "image": "images/episode-042-08.jpg"
+    },
+    {
+     "name": "DUOLEIMI 耳が動く光るウサギ帽子",
+     "asin": "B0BWJT7R48",
+     "url": "https://www.amazon.co.jp/dp/B0BWJT7R48?tag=tensaiidea-22",
+     "image": "images/episode-042-09.jpg"
+    },
+    {
+     "name": "アニマルランド カピバラペンケース",
+     "asin": "B0CP3W18RJ",
+     "url": "https://www.amazon.co.jp/dp/B0CP3W18RJ?tag=tensaiidea-22",
+     "image": "images/episode-042-10.jpg"
+    }
+   ]
+  },
+  {
    "id": "episode-041",
    "theme": "食べ物に化けてる天才グッズ10選",
    "youtube": "https://youtube.com/shorts/kiNbPxMCbbg",
