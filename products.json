@@ -2,6 +2,482 @@
  "tag": "tensaiidea-22",
  "episodes": [
   {
+   "id": "episode-048",
+   "theme": "押すと飛び出す天才グッズ10選",
+   "youtube": "https://youtube.com/shorts/IdztNf7r5TA",
+   "date": "2026-12-30",
+   "products": [
+    {
+     "name": "DEL-X 69穴バブルガン",
+     "asin": "B0B7QQHT2P",
+     "url": "https://www.amazon.co.jp/dp/B0B7QQHT2P?tag=tensaiidea-22",
+     "image": "images/episode-048-01.jpg"
+    },
+    {
+     "name": "役に立たないボックス",
+     "asin": "B0FQMHXQMX",
+     "url": "https://www.amazon.co.jp/dp/B0FQMHXQMX?tag=tensaiidea-22",
+     "image": "images/episode-048-02.jpg"
+    },
+    {
+     "name": "THANKO 綿棒おしあげくん",
+     "asin": "B0FF9VT639",
+     "url": "https://www.amazon.co.jp/dp/B0FF9VT639?tag=tensaiidea-22",
+     "image": "images/episode-048-03.jpg"
+    },
+    {
+     "name": "足踏みロケットランチャー",
+     "asin": "B09KL9NQ1Z",
+     "url": "https://www.amazon.co.jp/dp/B09KL9NQ1Z?tag=tensaiidea-22",
+     "image": "images/episode-048-04.jpg"
+    },
+    {
+     "name": "Scrub Daddy ソープダディー",
+     "asin": "B07MXQMX28",
+     "url": "https://www.amazon.co.jp/dp/B07MXQMX28?tag=tensaiidea-22",
+     "image": "images/episode-048-05.jpg"
+    },
+    {
+     "name": "OXO みじん切りチョッパー",
+     "asin": "B09WFWN76D",
+     "url": "https://www.amazon.co.jp/dp/B09WFWN76D?tag=tensaiidea-22",
+     "image": "images/episode-048-06.jpg"
+    },
+    {
+     "name": "Raisme 形状記憶ワンタッチ傘",
+     "asin": "B0DWSNL8CK",
+     "url": "https://www.amazon.co.jp/dp/B0DWSNL8CK?tag=tensaiidea-22",
+     "image": "images/episode-048-07.jpg"
+    },
+    {
+     "name": "Powangle ポップアップテント",
+     "asin": "B07D9PKFTF",
+     "url": "https://www.amazon.co.jp/dp/B07D9PKFTF?tag=tensaiidea-22",
+     "image": "images/episode-048-08.jpg"
+    },
+    {
+     "name": "CAWKAY 飛び出す蝶ボックス",
+     "asin": "B0GDQD62DC",
+     "url": "https://www.amazon.co.jp/dp/B0GDQD62DC?tag=tensaiidea-22",
+     "image": "images/episode-048-09.jpg"
+    },
+    {
+     "name": "latikaly 蜘蛛びっくり箱",
+     "asin": "B0GCJSKP3J",
+     "url": "https://www.amazon.co.jp/dp/B0GCJSKP3J?tag=tensaiidea-22",
+     "image": "images/episode-048-10.jpg"
+    }
+   ]
+  },
+  {
+   "id": "episode-047",
+   "theme": "2つが合体してる天才グッズ10選",
+   "youtube": "https://youtube.com/shorts/O_KS5f0bns4",
+   "date": "2026-12-30",
+   "products": [
+    {
+     "name": "Tayyyxf 扇風機付き傘",
+     "asin": "B0F4QYY94M",
+     "url": "https://www.amazon.co.jp/dp/B0F4QYY94M?tag=tensaiidea-22",
+     "image": "images/episode-047-01.jpg"
+    },
+    {
+     "name": "LEDライト付き手袋",
+     "asin": "B0G1YJTVY6",
+     "url": "https://www.amazon.co.jp/dp/B0G1YJTVY6?tag=tensaiidea-22",
+     "image": "images/episode-047-02.jpg"
+    },
+    {
+     "name": "miraiON カメラ付き耳かき",
+     "asin": "B0D5D29SX5",
+     "url": "https://www.amazon.co.jp/dp/B0D5D29SX5?tag=tensaiidea-22",
+     "image": "images/episode-047-03.jpg"
+    },
+    {
+     "name": "Mesqool 投影時計",
+     "asin": "B0D5V5N7LJ",
+     "url": "https://www.amazon.co.jp/dp/B0D5V5N7LJ?tag=tensaiidea-22",
+     "image": "images/episode-047-04.jpg"
+    },
+    {
+     "name": "ドリテック スプーンスケール",
+     "asin": "B00UWNBAAO",
+     "url": "https://www.amazon.co.jp/dp/B00UWNBAAO?tag=tensaiidea-22",
+     "image": "images/episode-047-05.jpg"
+    },
+    {
+     "name": "音楽が流れるアイウォーマー",
+     "asin": "B0DCG7DC63",
+     "url": "https://www.amazon.co.jp/dp/B0DCG7DC63?tag=tensaiidea-22",
+     "image": "images/episode-047-06.jpg"
+    },
+    {
+     "name": "Fenghome 椅子付きリュック",
+     "asin": "B0DRD4TRZS",
+     "url": "https://www.amazon.co.jp/dp/B0DRD4TRZS?tag=tensaiidea-22",
+     "image": "images/episode-047-07.jpg"
+    },
+    {
+     "name": "KOFUBOKE ローラーシューズ",
+     "asin": "B09KL55868",
+     "url": "https://www.amazon.co.jp/dp/B09KL55868?tag=tensaiidea-22",
+     "image": "images/episode-047-08.jpg"
+    },
+    {
+     "name": "PALTIA ステッキチェア",
+     "asin": "B0G46B1TRR",
+     "url": "https://www.amazon.co.jp/dp/B0G46B1TRR?tag=tensaiidea-22",
+     "image": "images/episode-047-09.jpg"
+    },
+    {
+     "name": "ソーラーファンハット",
+     "asin": "B0FWCZWQYH",
+     "url": "https://www.amazon.co.jp/dp/B0FWCZWQYH?tag=tensaiidea-22",
+     "image": "images/episode-047-10.jpg"
+    }
+   ]
+  },
+  {
+   "id": "newidea-007",
+   "theme": "素材を変えたら別物になった天才グッズ10選なのだ",
+   "youtube": "https://youtube.com/shorts/WPJKsaB8YAY",
+   "date": "2026-12-30",
+   "products": [
+    {
+     "name": "YEAVS ステンレスまな板",
+     "asin": "B07WDV6BMK",
+     "url": "https://www.amazon.co.jp/dp/B07WDV6BMK?tag=tensaiidea-22",
+     "image": "images/newidea-007-01.jpg"
+    },
+    {
+     "name": "Co-Goods 珪藻土バスマット",
+     "asin": "B0DNYJQ7XD",
+     "url": "https://www.amazon.co.jp/dp/B0DNYJQ7XD?tag=tensaiidea-22",
+     "image": "images/newidea-007-02.jpg"
+    },
+    {
+     "name": "東洋セラミックス 陶器コーヒーフィルター",
+     "asin": "B003Y8YR1S",
+     "url": "https://www.amazon.co.jp/dp/B003Y8YR1S?tag=tensaiidea-22",
+     "image": "images/newidea-007-03.jpg"
+    },
+    {
+     "name": "SaintGraal ステンレスの氷",
+     "asin": "B09KS8FYLG",
+     "url": "https://www.amazon.co.jp/dp/B09KS8FYLG?tag=tensaiidea-22",
+     "image": "images/newidea-007-04.jpg"
+    },
+    {
+     "name": "VITOMS ガラス爪やすり",
+     "asin": "B098D962GQ",
+     "url": "https://www.amazon.co.jp/dp/B098D962GQ?tag=tensaiidea-22",
+     "image": "images/newidea-007-05.jpg"
+    },
+    {
+     "name": "村の鍛冶屋 チタン箸",
+     "asin": "B08BQYBX2J",
+     "url": "https://www.amazon.co.jp/dp/B08BQYBX2J?tag=tensaiidea-22",
+     "image": "images/newidea-007-06.jpg"
+    },
+    {
+     "name": "ECVISION 木製スピーカー",
+     "asin": "B01K9OL3EI",
+     "url": "https://www.amazon.co.jp/dp/B01K9OL3EI?tag=tensaiidea-22",
+     "image": "images/newidea-007-07.jpg"
+    },
+    {
+     "name": "京セラ セラミック包丁",
+     "asin": "B0FHKH3W8F",
+     "url": "https://www.amazon.co.jp/dp/B0FHKH3W8F?tag=tensaiidea-22",
+     "image": "images/newidea-007-08.jpg"
+    },
+    {
+     "name": "ガラスストロー10本セット",
+     "asin": "B0DDBRZZ21",
+     "url": "https://www.amazon.co.jp/dp/B0DDBRZZ21?tag=tensaiidea-22",
+     "image": "images/newidea-007-09.jpg"
+    },
+    {
+     "name": "DETAIL 紙みたいな財布",
+     "asin": "B0D5LTVFG9",
+     "url": "https://www.amazon.co.jp/dp/B0D5LTVFG9?tag=tensaiidea-22",
+     "image": "images/newidea-007-10.jpg"
+    }
+   ]
+  },
+  {
+   "id": "episode-046",
+   "theme": "引っ張ると別物になる天才グッズ10選",
+   "youtube": "https://youtube.com/shorts/OPO6dsjl_k8",
+   "date": "2026-12-30",
+   "products": [
+    {
+     "name": "XiaZ 伸縮散水ホース",
+     "asin": "B0DSBR99P7",
+     "url": "https://www.amazon.co.jp/dp/B0DSBR99P7?tag=tensaiidea-22",
+     "image": "images/episode-046-01.jpg"
+    },
+    {
+     "name": "YNYN ブックライト",
+     "asin": "B0FKMWG21F",
+     "url": "https://www.amazon.co.jp/dp/B0FKMWG21F?tag=tensaiidea-22",
+     "image": "images/episode-046-02.jpg"
+    },
+    {
+     "name": "Coleman クイックアップシェード",
+     "asin": "B0DKN6KFBQ",
+     "url": "https://www.amazon.co.jp/dp/B0DKN6KFBQ?tag=tensaiidea-22",
+     "image": "images/episode-046-03.jpg"
+    },
+    {
+     "name": "Eyliden 折りたたみシリコンバケツ",
+     "asin": "B08NGCZGNY",
+     "url": "https://www.amazon.co.jp/dp/B08NGCZGNY?tag=tensaiidea-22",
+     "image": "images/episode-046-04.jpg"
+    },
+    {
+     "name": "lalarimi 折りたためる電気ケトル",
+     "asin": "B0D7VWPBD5",
+     "url": "https://www.amazon.co.jp/dp/B0D7VWPBD5?tag=tensaiidea-22",
+     "image": "images/episode-046-05.jpg"
+    },
+    {
+     "name": "ADOFUN 伸縮ステンレスストロー",
+     "asin": "B0FFGY7RNM",
+     "url": "https://www.amazon.co.jp/dp/B0FFGY7RNM?tag=tensaiidea-22",
+     "image": "images/episode-046-06.jpg"
+    },
+    {
+     "name": "Housolution 折りたたみマジックハンド",
+     "asin": "B091F5MHGV",
+     "url": "https://www.amazon.co.jp/dp/B091F5MHGV?tag=tensaiidea-22",
+     "image": "images/episode-046-07.jpg"
+    },
+    {
+     "name": "JEJIET 伸縮式電撃殺虫ラケット",
+     "asin": "B0FJGF9Z89",
+     "url": "https://www.amazon.co.jp/dp/B0FJGF9Z89?tag=tensaiidea-22",
+     "image": "images/episode-046-08.jpg"
+    },
+    {
+     "name": "XF668 伸縮孫の手",
+     "asin": "B08B7RB7HZ",
+     "url": "https://www.amazon.co.jp/dp/B08B7RB7HZ?tag=tensaiidea-22",
+     "image": "images/episode-046-09.jpg"
+    },
+    {
+     "name": "aninako 折り畳みシリコンコップ",
+     "asin": "B0CQ3WBV55",
+     "url": "https://www.amazon.co.jp/dp/B0CQ3WBV55?tag=tensaiidea-22",
+     "image": "images/episode-046-10.jpg"
+    }
+   ]
+  },
+  {
+   "id": "episode-045",
+   "theme": "回すだけで終わる天才グッズ10選",
+   "youtube": "https://youtube.com/shorts/-EFbXFwWuaw",
+   "date": "2026-12-30",
+   "products": [
+    {
+     "name": "Bartram アップルピーラー りんご皮むき器 回転式",
+     "asin": "B076H24N5Q",
+     "url": "https://www.amazon.co.jp/dp/B076H24N5Q?tag=tensaiidea-22",
+     "image": "images/episode-045-01.jpg"
+    },
+    {
+     "name": "wanqing スパイラル野菜カッター",
+     "asin": "B0C9STDL9W",
+     "url": "https://www.amazon.co.jp/dp/B0C9STDL9W?tag=tensaiidea-22",
+     "image": "images/episode-045-02.jpg"
+    },
+    {
+     "name": "eモンズ わたあめメーカー わたがしアメイジング",
+     "asin": "B09DKYVZTJ",
+     "url": "https://www.amazon.co.jp/dp/B09DKYVZTJ?tag=tensaiidea-22",
+     "image": "images/episode-045-03.jpg"
+    },
+    {
+     "name": "LITHON 回転寿司トレイン KTSS-001W",
+     "asin": "B07T4MMLQ8",
+     "url": "https://www.amazon.co.jp/dp/B07T4MMLQ8?tag=tensaiidea-22",
+     "image": "images/episode-045-04.jpg"
+    },
+    {
+     "name": "パール金属 そうめん流し器 D-1407",
+     "asin": "B08C56N8CL",
+     "url": "https://www.amazon.co.jp/dp/B08C56N8CL?tag=tensaiidea-22",
+     "image": "images/episode-045-05.jpg"
+    },
+    {
+     "name": "soukengen ワインディングマシン 1本巻き",
+     "asin": "B0F1TLG52K",
+     "url": "https://www.amazon.co.jp/dp/B0F1TLG52K?tag=tensaiidea-22",
+     "image": "images/episode-045-06.jpg"
+    },
+    {
+     "name": "Leebein 電動お掃除ブラシ バスポリッシャー",
+     "asin": "B0FBWVCDKZ",
+     "url": "https://www.amazon.co.jp/dp/B0FBWVCDKZ?tag=tensaiidea-22",
+     "image": "images/episode-045-07.jpg"
+    },
+    {
+     "name": "汚水分離 回転モップ バケツ付き",
+     "asin": "B0FPM2JFZT",
+     "url": "https://www.amazon.co.jp/dp/B0FPM2JFZT?tag=tensaiidea-22",
+     "image": "images/episode-045-08.jpg"
+    },
+    {
+     "name": "DORAMI ラジオメーター",
+     "asin": "B075CRFG38",
+     "url": "https://www.amazon.co.jp/dp/B075CRFG38?tag=tensaiidea-22",
+     "image": "images/episode-045-09.jpg"
+    },
+    {
+     "name": "OXO サラダスピナー 野菜水切り器",
+     "asin": "B0759B935Q",
+     "url": "https://www.amazon.co.jp/dp/B0759B935Q?tag=tensaiidea-22",
+     "image": "images/episode-045-10.jpg"
+    }
+   ]
+  },
+  {
+   "id": "episode-044",
+   "theme": "勝手に動き回る天才グッズ10選",
+   "youtube": "https://youtube.com/shorts/d_rTzVpZDZk",
+   "date": "2026-12-30",
+   "products": [
+    {
+     "name": "ロボットプラザ 壁を走る忍者ラジコンカー",
+     "asin": "B08RYW99WN",
+     "url": "https://www.amazon.co.jp/dp/B08RYW99WN?tag=tensaiidea-22",
+     "image": "images/episode-044-01.jpg"
+    },
+    {
+     "name": "Gimama フライングボール",
+     "asin": "B09DSZCW7Y",
+     "url": "https://www.amazon.co.jp/dp/B09DSZCW7Y?tag=tensaiidea-22",
+     "image": "images/episode-044-02.jpg"
+    },
+    {
+     "name": "Kitoy インタラクティブ猫ボール",
+     "asin": "B0CBRRYWN3",
+     "url": "https://www.amazon.co.jp/dp/B0CBRRYWN3?tag=tensaiidea-22",
+     "image": "images/episode-044-03.jpg"
+    },
+    {
+     "name": "声で動くロボット犬",
+     "asin": "B0FN4H9L6Y",
+     "url": "https://www.amazon.co.jp/dp/B0FN4H9L6Y?tag=tensaiidea-22",
+     "image": "images/episode-044-04.jpg"
+    },
+    {
+     "name": "JKUNDA 水陸両用ラジコンカー",
+     "asin": "B0BM5C1VKL",
+     "url": "https://www.amazon.co.jp/dp/B0BM5C1VKL?tag=tensaiidea-22",
+     "image": "images/episode-044-05.jpg"
+    },
+    {
+     "name": "ハピネット RC ジュラシック・ワールド T-レックス",
+     "asin": "B0FDFHQ11Y",
+     "url": "https://www.amazon.co.jp/dp/B0FDFHQ11Y?tag=tensaiidea-22",
+     "image": "images/episode-044-06.jpg"
+    },
+    {
+     "name": "CLOCKY 逃げる目覚まし時計",
+     "asin": "B000PWLTNA",
+     "url": "https://www.amazon.co.jp/dp/B000PWLTNA?tag=tensaiidea-22",
+     "image": "images/episode-044-07.jpg"
+    },
+    {
+     "name": "ロボットプラザ 人型ロボット",
+     "asin": "B08GLL1Q2C",
+     "url": "https://www.amazon.co.jp/dp/B08GLL1Q2C?tag=tensaiidea-22",
+     "image": "images/episode-044-08.jpg"
+    },
+    {
+     "name": "Tecnock ジェスチャーラジコン スタントカー",
+     "asin": "B0DJ8F4MQ4",
+     "url": "https://www.amazon.co.jp/dp/B0DJ8F4MQ4?tag=tensaiidea-22",
+     "image": "images/episode-044-09.jpg"
+    },
+    {
+     "name": "Nitkiip ラジコン ワニボート",
+     "asin": "B0FXGBG5X4",
+     "url": "https://www.amazon.co.jp/dp/B0FXGBG5X4?tag=tensaiidea-22",
+     "image": "images/episode-044-10.jpg"
+    }
+   ]
+  },
+  {
+   "id": "episode-043",
+   "theme": "水で姿が変わる天才グッズ10選",
+   "youtube": "https://youtube.com/shorts/46cyFaKJd_g",
+   "date": "2026-12-30",
+   "products": [
+    {
+     "name": "Septo マジカルウォーターペインティングペン",
+     "asin": "B09WV22G39",
+     "url": "https://www.amazon.co.jp/dp/B09WV22G39?tag=tensaiidea-22",
+     "image": "images/episode-043-01.jpg"
+    },
+    {
+     "name": "マジックパフィーペイント 3Dドローイングセット",
+     "asin": "B0FFYT7173",
+     "url": "https://www.amazon.co.jp/dp/B0FFYT7173?tag=tensaiidea-22",
+     "image": "images/episode-043-02.jpg"
+    },
+    {
+     "name": "SnoWonder 人工雪 スノーパウダー",
+     "asin": "B018A6GR0M",
+     "url": "https://www.amazon.co.jp/dp/B018A6GR0M?tag=tensaiidea-22",
+     "image": "images/episode-043-03.jpg"
+    },
+    {
+     "name": "冷たい物を注ぐと桜が現れるロックグラス 桜の花",
+     "asin": "B0CW2ZT8DL",
+     "url": "https://www.amazon.co.jp/dp/B0CW2ZT8DL?tag=tensaiidea-22",
+     "image": "images/episode-043-04.jpg"
+    },
+    {
+     "name": "Rovtop 7色LEDシャワーヘッド",
+     "asin": "B093BHW77R",
+     "url": "https://www.amazon.co.jp/dp/B093BHW77R?tag=tensaiidea-22",
+     "image": "images/episode-043-05.jpg"
+    },
+    {
+     "name": "by Amazon 圧縮食器スポンジ",
+     "asin": "B0CFL8DBPP",
+     "url": "https://www.amazon.co.jp/dp/B0CFL8DBPP?tag=tensaiidea-22",
+     "image": "images/episode-043-06.jpg"
+    },
+    {
+     "name": "子どもの才能 のびーるせっけん",
+     "asin": "B0F9TL4617",
+     "url": "https://www.amazon.co.jp/dp/B0F9TL4617?tag=tensaiidea-22",
+     "image": "images/episode-043-07.jpg"
+    },
+    {
+     "name": "Tipmant 電子魚",
+     "asin": "B087C47QHR",
+     "url": "https://www.amazon.co.jp/dp/B087C47QHR?tag=tensaiidea-22",
+     "image": "images/episode-043-08.jpg"
+    },
+    {
+     "name": "水風船 スプラッシュボール マグネット式",
+     "asin": "B0CYZBLZZV",
+     "url": "https://www.amazon.co.jp/dp/B0CYZBLZZV?tag=tensaiidea-22",
+     "image": "images/episode-043-09.jpg"
+    },
+    {
+     "name": "まなぶろ カラフルバスパレット レインボーミックス",
+     "asin": "B08KJZRPPC",
+     "url": "https://www.amazon.co.jp/dp/B08KJZRPPC?tag=tensaiidea-22",
+     "image": "images/episode-043-10.jpg"
+    }
+   ]
+  },
+  {
    "id": "episode-042",
    "theme": "動物に化けてる天才グッズ10選",
    "youtube": "https://youtube.com/shorts/JkS4Zt4UKgU",
