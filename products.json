@@ -2,6 +2,482 @@
  "tag": "tensaiidea-22",
  "episodes": [
   {
+   "id": "episode-054",
+   "theme": "空気で膨らむ天才グッズ10選",
+   "youtube": "https://youtube.com/shorts/ii7ysrSvWUk",
+   "date": "2026-12-31",
+   "products": [
+    {
+     "name": "FUNKY工房 恐竜着ぐるみ",
+     "asin": "B0DC4L7S95",
+     "url": "https://www.amazon.co.jp/dp/B0DC4L7S95?tag=tensaiidea-22",
+     "image": "images/episode-054-01.jpg"
+    },
+    {
+     "name": "Fkstyle インフレータブルカヤック",
+     "asin": "B0FSKCYNPY",
+     "url": "https://www.amazon.co.jp/dp/B0FSKCYNPY?tag=tensaiidea-22",
+     "image": "images/episode-054-02.jpg"
+    },
+    {
+     "name": "Naturehike エアーテント",
+     "asin": "B0CSSY73C6",
+     "url": "https://www.amazon.co.jp/dp/B0CSSY73C6?tag=tensaiidea-22",
+     "image": "images/episode-054-03.jpg"
+    },
+    {
+     "name": "MGC バブルボール",
+     "asin": "B0B2CWX15T",
+     "url": "https://www.amazon.co.jp/dp/B0B2CWX15T?tag=tensaiidea-22",
+     "image": "images/episode-054-04.jpg"
+    },
+    {
+     "name": "KAIERSN エアートラック",
+     "asin": "B09RX2D7TF",
+     "url": "https://www.amazon.co.jp/dp/B09RX2D7TF?tag=tensaiidea-22",
+     "image": "images/episode-054-05.jpg"
+    },
+    {
+     "name": "FBSPORT 車中泊エアーベッド",
+     "asin": "B0CZ9CWWL6",
+     "url": "https://www.amazon.co.jp/dp/B0CZ9CWWL6?tag=tensaiidea-22",
+     "image": "images/episode-054-06.jpg"
+    },
+    {
+     "name": "Phoenix H型ネックピロー",
+     "asin": "B0CV3JPQSM",
+     "url": "https://www.amazon.co.jp/dp/B0CV3JPQSM?tag=tensaiidea-22",
+     "image": "images/episode-054-07.jpg"
+    },
+    {
+     "name": "戦車フロート 水鉄砲付き浮き輪",
+     "asin": "B0BBG7LT66",
+     "url": "https://www.amazon.co.jp/dp/B0BBG7LT66?tag=tensaiidea-22",
+     "image": "images/episode-054-08.jpg"
+    },
+    {
+     "name": "POKEMON AIR ピカチュウ",
+     "asin": "B08SHR9KQV",
+     "url": "https://www.amazon.co.jp/dp/B08SHR9KQV?tag=tensaiidea-22",
+     "image": "images/episode-054-09.jpg"
+    },
+    {
+     "name": "HHXZY エアーサンドバッグ",
+     "asin": "B01AHTV2G4",
+     "url": "https://www.amazon.co.jp/dp/B01AHTV2G4?tag=tensaiidea-22",
+     "image": "images/episode-054-10.jpg"
+    }
+   ]
+  },
+  {
+   "id": "episode-053",
+   "theme": "小さいのに本物として使える天才グッズ10選",
+   "youtube": "https://youtube.com/shorts/d2injhqgOvQ",
+   "date": "2026-12-31",
+   "products": [
+    {
+     "name": "KODAK CHARMERA キーチェーンカメラ",
+     "asin": "B0FKBDT8FR",
+     "url": "https://www.amazon.co.jp/dp/B0FKBDT8FR?tag=tensaiidea-22",
+     "image": "images/episode-053-01.jpg"
+    },
+    {
+     "name": "Turbo Racing C65 1/76ドリフトラジコン",
+     "asin": "B0FTZHQ68J",
+     "url": "https://www.amazon.co.jp/dp/B0FTZHQ68J?tag=tensaiidea-22",
+     "image": "images/episode-053-02.jpg"
+    },
+    {
+     "name": "山善 ミニ炊飯器 YJG-M150",
+     "asin": "B07YPCVTK7",
+     "url": "https://www.amazon.co.jp/dp/B07YPCVTK7?tag=tensaiidea-22",
+     "image": "images/episode-053-03.jpg"
+    },
+    {
+     "name": "BonSem ミニプリンター",
+     "asin": "B0CR49344F",
+     "url": "https://www.amazon.co.jp/dp/B0CR49344F?tag=tensaiidea-22",
+     "image": "images/episode-053-04.jpg"
+    },
+    {
+     "name": "Holy Stone HS210 ミニドローン",
+     "asin": "B07DJZ8FWC",
+     "url": "https://www.amazon.co.jp/dp/B07DJZ8FWC?tag=tensaiidea-22",
+     "image": "images/episode-053-05.jpg"
+    },
+    {
+     "name": "サンイ ハンディミシン",
+     "asin": "B08H4DTFZF",
+     "url": "https://www.amazon.co.jp/dp/B08H4DTFZF?tag=tensaiidea-22",
+     "image": "images/episode-053-06.jpg"
+    },
+    {
+     "name": "Luocute ミニクラフトアイロン",
+     "asin": "B0D2DTB2ZP",
+     "url": "https://www.amazon.co.jp/dp/B0D2DTB2ZP?tag=tensaiidea-22",
+     "image": "images/episode-053-07.jpg"
+    },
+    {
+     "name": "COWSAR 小型冷蔵庫4L",
+     "asin": "B0FH2JB92V",
+     "url": "https://www.amazon.co.jp/dp/B0FH2JB92V?tag=tensaiidea-22",
+     "image": "images/episode-053-08.jpg"
+    },
+    {
+     "name": "My Arcade テトリス ポケットプレイヤー",
+     "asin": "B0BT413W7H",
+     "url": "https://www.amazon.co.jp/dp/B0BT413W7H?tag=tensaiidea-22",
+     "image": "images/episode-053-09.jpg"
+    },
+    {
+     "name": "JEJILL ミニプロジェクター",
+     "asin": "B0FW57774Q",
+     "url": "https://www.amazon.co.jp/dp/B0FW57774Q?tag=tensaiidea-22",
+     "image": "images/episode-053-10.jpg"
+    }
+   ]
+  },
+  {
+   "id": "newidea-008",
+   "theme": "大晦日の夜、こたつから出られなくなる天才グッズ10選",
+   "youtube": "https://youtube.com/shorts/TUrx3owdiJ4",
+   "date": "2026-12-31",
+   "products": [
+    {
+     "name": "マルカン にゃんこの和みこたつ",
+     "asin": "B08HR2SV8S",
+     "url": "https://www.amazon.co.jp/dp/B08HR2SV8S?tag=tensaiidea-22",
+     "image": "images/newidea-008-01.jpg"
+    },
+    {
+     "name": "EITO 寝たままプリズムメガネ",
+     "asin": "B01M6Y3RLI",
+     "url": "https://www.amazon.co.jp/dp/B01M6Y3RLI?tag=tensaiidea-22",
+     "image": "images/newidea-008-02.jpg"
+    },
+    {
+     "name": "サンクラフト ポテトング",
+     "asin": "B003VM82VS",
+     "url": "https://www.amazon.co.jp/dp/B003VM82VS?tag=tensaiidea-22",
+     "image": "images/newidea-008-03.jpg"
+    },
+    {
+     "name": "Kyerlish カップウォーマー",
+     "asin": "B0BNM6DMB9",
+     "url": "https://www.amazon.co.jp/dp/B0BNM6DMB9?tag=tensaiidea-22",
+     "image": "images/newidea-008-04.jpg"
+    },
+    {
+     "name": "山善 蓄熱式湯たんぽ",
+     "asin": "B0DFGY5LBX",
+     "url": "https://www.amazon.co.jp/dp/B0DFGY5LBX?tag=tensaiidea-22",
+     "image": "images/newidea-008-05.jpg"
+    },
+    {
+     "name": "明誠 電気足温器",
+     "asin": "B0G4CCKPS8",
+     "url": "https://www.amazon.co.jp/dp/B0G4CCKPS8?tag=tensaiidea-22",
+     "image": "images/newidea-008-06.jpg"
+    },
+    {
+     "name": "下村企販 ムッキーちゃん",
+     "asin": "B00ZTNUDX2",
+     "url": "https://www.amazon.co.jp/dp/B00ZTNUDX2?tag=tensaiidea-22",
+     "image": "images/newidea-008-07.jpg"
+    },
+    {
+     "name": "WOYIN スマホ画面拡大鏡",
+     "asin": "B08L9CKDKN",
+     "url": "https://www.amazon.co.jp/dp/B08L9CKDKN?tag=tensaiidea-22",
+     "image": "images/newidea-008-08.jpg"
+    },
+    {
+     "name": "袖付き着る布団 かいまき布団",
+     "asin": "B08MBXJCRH",
+     "url": "https://www.amazon.co.jp/dp/B08MBXJCRH?tag=tensaiidea-22",
+     "image": "images/newidea-008-09.jpg"
+    },
+    {
+     "name": "codify 電気ルームブーツ",
+     "asin": "B0DGFYMTG1",
+     "url": "https://www.amazon.co.jp/dp/B0DGFYMTG1?tag=tensaiidea-22",
+     "image": "images/newidea-008-10.jpg"
+    }
+   ]
+  },
+  {
+   "id": "episode-052",
+   "theme": "光で別世界になる天才グッズ10選",
+   "youtube": "https://youtube.com/shorts/pi9Gj0-gvIM",
+   "date": "2026-12-31",
+   "products": [
+    {
+     "name": "ASHATA 3Dホログラムファン",
+     "asin": "B0B2QDX3FY",
+     "url": "https://www.amazon.co.jp/dp/B0B2QDX3FY?tag=tensaiidea-22",
+     "image": "images/episode-052-01.jpg"
+    },
+    {
+     "name": "Stemclas プラズマボール",
+     "asin": "B08L5Z2Q49",
+     "url": "https://www.amazon.co.jp/dp/B08L5Z2Q49?tag=tensaiidea-22",
+     "image": "images/episode-052-02.jpg"
+    },
+    {
+     "name": "YunLone プラネタリウム",
+     "asin": "B0BYVG772M",
+     "url": "https://www.amazon.co.jp/dp/B0BYVG772M?tag=tensaiidea-22",
+     "image": "images/episode-052-03.jpg"
+    },
+    {
+     "name": "Jambo 溶岩ランプ",
+     "asin": "B08KSWFRLT",
+     "url": "https://www.amazon.co.jp/dp/B08KSWFRLT?tag=tensaiidea-22",
+     "image": "images/episode-052-04.jpg"
+    },
+    {
+     "name": "ZuoMei 光る氷",
+     "asin": "B00HG4O47S",
+     "url": "https://www.amazon.co.jp/dp/B00HG4O47S?tag=tensaiidea-22",
+     "image": "images/episode-052-05.jpg"
+    },
+    {
+     "name": "Liberty Imports LEDライトアップ傘",
+     "asin": "B082BFDK3F",
+     "url": "https://www.amazon.co.jp/dp/B082BFDK3F?tag=tensaiidea-22",
+     "image": "images/episode-052-06.jpg"
+    },
+    {
+     "name": "Amosfun 光ファイバーランプ",
+     "asin": "B0BM661FWH",
+     "url": "https://www.amazon.co.jp/dp/B0BM661FWH?tag=tensaiidea-22",
+     "image": "images/episode-052-07.jpg"
+    },
+    {
+     "name": "Morimi ライトアップノート",
+     "asin": "B0FF4JY91F",
+     "url": "https://www.amazon.co.jp/dp/B0FF4JY91F?tag=tensaiidea-22",
+     "image": "images/episode-052-08.jpg"
+    },
+    {
+     "name": "TOSSPER 蛇口LEDライト",
+     "asin": "B09PHCFH3N",
+     "url": "https://www.amazon.co.jp/dp/B09PHCFH3N?tag=tensaiidea-22",
+     "image": "images/episode-052-09.jpg"
+    },
+    {
+     "name": "UIBRLUK ウォーターリップルライト",
+     "asin": "B0G5379S7W",
+     "url": "https://www.amazon.co.jp/dp/B0G5379S7W?tag=tensaiidea-22",
+     "image": "images/episode-052-10.jpg"
+    }
+   ]
+  },
+  {
+   "id": "episode-051",
+   "theme": "見えないものが見える天才グッズ10選",
+   "youtube": "https://youtube.com/shorts/yaK1jr0yqNo",
+   "date": "2026-12-31",
+   "products": [
+    {
+     "name": "VOICE 盗聴器発見器",
+     "asin": "B0GL95J5WX",
+     "url": "https://www.amazon.co.jp/dp/B0GL95J5WX?tag=tensaiidea-22",
+     "image": "images/episode-051-01.jpg"
+    },
+    {
+     "name": "OKUBOX 内視鏡カメラ",
+     "asin": "B0CXCW4FDC",
+     "url": "https://www.amazon.co.jp/dp/B0CXCW4FDC?tag=tensaiidea-22",
+     "image": "images/episode-051-02.jpg"
+    },
+    {
+     "name": "Lepro ブラックライト",
+     "asin": "B09636FL56",
+     "url": "https://www.amazon.co.jp/dp/B09636FL56?tag=tensaiidea-22",
+     "image": "images/episode-051-03.jpg"
+    },
+    {
+     "name": "Franklin ProSensor M210 壁裏センサー",
+     "asin": "B0917VXLDK",
+     "url": "https://www.amazon.co.jp/dp/B0917VXLDK?tag=tensaiidea-22",
+     "image": "images/episode-051-04.jpg"
+    },
+    {
+     "name": "SKYBASIC デジタル顕微鏡",
+     "asin": "B0DGTDR4J6",
+     "url": "https://www.amazon.co.jp/dp/B0DGTDR4J6?tag=tensaiidea-22",
+     "image": "images/episode-051-05.jpg"
+    },
+    {
+     "name": "Dmyond 金属探知機ピンポインター",
+     "asin": "B08KZQBGHF",
+     "url": "https://www.amazon.co.jp/dp/B08KZQBGHF?tag=tensaiidea-22",
+     "image": "images/episode-051-06.jpg"
+    },
+    {
+     "name": "OUTBEAR 一酸化炭素チェッカー",
+     "asin": "B0CJTFZPWW",
+     "url": "https://www.amazon.co.jp/dp/B0CJTFZPWW?tag=tensaiidea-22",
+     "image": "images/episode-051-07.jpg"
+    },
+    {
+     "name": "タニタ アルコールチェッカー",
+     "asin": "B0G48MG9ZD",
+     "url": "https://www.amazon.co.jp/dp/B0G48MG9ZD?tag=tensaiidea-22",
+     "image": "images/episode-051-08.jpg"
+    },
+    {
+     "name": "GAIN EXPRESS デシベルメーター",
+     "asin": "B0DJVGX4ZK",
+     "url": "https://www.amazon.co.jp/dp/B0DJVGX4ZK?tag=tensaiidea-22",
+     "image": "images/episode-051-09.jpg"
+    },
+    {
+     "name": "Sonovara 空気質モニター",
+     "asin": "B0FWJRV6FH",
+     "url": "https://www.amazon.co.jp/dp/B0FWJRV6FH?tag=tensaiidea-22",
+     "image": "images/episode-051-10.jpg"
+    }
+   ]
+  },
+  {
+   "id": "episode-050",
+   "theme": "熱で姿が変わる天才グッズ10選",
+   "youtube": "https://youtube.com/shorts/AgAJccPQgXE",
+   "date": "2026-12-31",
+   "products": [
+    {
+     "name": "丸モ高木陶器 温感ゆる猫マグ",
+     "asin": "B0DK6P7566",
+     "url": "https://www.amazon.co.jp/dp/B0DK6P7566?tag=tensaiidea-22",
+     "image": "images/episode-050-01.jpg"
+    },
+    {
+     "name": "PILOT フリクションボールスイッチ",
+     "asin": "B0GLN38QGL",
+     "url": "https://www.amazon.co.jp/dp/B0GLN38QGL?tag=tensaiidea-22",
+     "image": "images/episode-050-02.jpg"
+    },
+    {
+     "name": "KKnoon スターリングエンジン",
+     "asin": "B0CYC6LY24",
+     "url": "https://www.amazon.co.jp/dp/B0CYC6LY24?tag=tensaiidea-22",
+     "image": "images/episode-050-03.jpg"
+    },
+    {
+     "name": "ESJNNK 温感離乳食スプーン",
+     "asin": "B0F7R9XY66",
+     "url": "https://www.amazon.co.jp/dp/B0F7R9XY66?tag=tensaiidea-22",
+     "image": "images/episode-050-04.jpg"
+    },
+    {
+     "name": "ナカトシ産業 ホワイトプラバン",
+     "asin": "B01N6SYFS0",
+     "url": "https://www.amazon.co.jp/dp/B01N6SYFS0?tag=tensaiidea-22",
+     "image": "images/episode-050-05.jpg"
+    },
+    {
+     "name": "HIKPSOD ストーブファン",
+     "asin": "B09S9R5F7T",
+     "url": "https://www.amazon.co.jp/dp/B09S9R5F7T?tag=tensaiidea-22",
+     "image": "images/episode-050-06.jpg"
+    },
+    {
+     "name": "THANKO 氷穴クーラー",
+     "asin": "B0GRY6DW46",
+     "url": "https://www.amazon.co.jp/dp/B0GRY6DW46?tag=tensaiidea-22",
+     "image": "images/episode-050-07.jpg"
+    },
+    {
+     "name": "STAEDTLER FIMOソフト24色",
+     "asin": "B000LLMX62",
+     "url": "https://www.amazon.co.jp/dp/B000LLMX62?tag=tensaiidea-22",
+     "image": "images/episode-050-08.jpg"
+    },
+    {
+     "name": "CC3D 温度変色フィラメント",
+     "asin": "B0D1JLYRHB",
+     "url": "https://www.amazon.co.jp/dp/B0D1JLYRHB?tag=tensaiidea-22",
+     "image": "images/episode-050-09.jpg"
+    },
+    {
+     "name": "NOONI リップオイル",
+     "asin": "B0CKF5SX1M",
+     "url": "https://www.amazon.co.jp/dp/B0CKF5SX1M?tag=tensaiidea-22",
+     "image": "images/episode-050-10.jpg"
+    }
+   ]
+  },
+  {
+   "id": "episode-049",
+   "theme": "中が丸見えな天才グッズ10選",
+   "youtube": "https://youtube.com/shorts/EycVIOAlD5w",
+   "date": "2026-12-31",
+   "products": [
+    {
+     "name": "TWINBIRD ミラーガラストースター",
+     "asin": "B00N3FDI44",
+     "url": "https://www.amazon.co.jp/dp/B00N3FDI44?tag=tensaiidea-22",
+     "image": "images/episode-049-01.jpg"
+    },
+    {
+     "name": "YUNZII X75 透明キーボード",
+     "asin": "B0BLTPHFVQ",
+     "url": "https://www.amazon.co.jp/dp/B0BLTPHFVQ?tag=tensaiidea-22",
+     "image": "images/episode-049-02.jpg"
+    },
+    {
+     "name": "GameSir Kaleid Flux スケルトンコントローラー",
+     "asin": "B0CP7DK2M5",
+     "url": "https://www.amazon.co.jp/dp/B0CP7DK2M5?tag=tensaiidea-22",
+     "image": "images/episode-049-03.jpg"
+    },
+    {
+     "name": "Harman Kardon SoundSticks 4",
+     "asin": "B09YV6C3N3",
+     "url": "https://www.amazon.co.jp/dp/B09YV6C3N3?tag=tensaiidea-22",
+     "image": "images/episode-049-04.jpg"
+    },
+    {
+     "name": "Latuna ガラス電気ケトル",
+     "asin": "B0C4L3SFJZ",
+     "url": "https://www.amazon.co.jp/dp/B0C4L3SFJZ?tag=tensaiidea-22",
+     "image": "images/episode-049-05.jpg"
+    },
+    {
+     "name": "KAIHAOWIN クリアチェア",
+     "asin": "B09N6KM2S2",
+     "url": "https://www.amazon.co.jp/dp/B09N6KM2S2?tag=tensaiidea-22",
+     "image": "images/episode-049-06.jpg"
+    },
+    {
+     "name": "TREEWETO スケルトン懐中時計",
+     "asin": "B07CZXWL8X",
+     "url": "https://www.amazon.co.jp/dp/B07CZXWL8X?tag=tensaiidea-22",
+     "image": "images/episode-049-07.jpg"
+    },
+    {
+     "name": "Outdoorm 透明カリンバ",
+     "asin": "B0GSVMGMC3",
+     "url": "https://www.amazon.co.jp/dp/B0GSVMGMC3?tag=tensaiidea-22",
+     "image": "images/episode-049-08.jpg"
+    },
+    {
+     "name": "Amvel お風呂deサウナ傘",
+     "asin": "B0FN3M62W8",
+     "url": "https://www.amazon.co.jp/dp/B0FN3M62W8?tag=tensaiidea-22",
+     "image": "images/episode-049-09.jpg"
+    },
+    {
+     "name": "WAT CHARGER スケルトン充電器",
+     "asin": "B0DR7SQRHZ",
+     "url": "https://www.amazon.co.jp/dp/B0DR7SQRHZ?tag=tensaiidea-22",
+     "image": "images/episode-049-10.jpg"
+    }
+   ]
+  },
+  {
    "id": "episode-048",
    "theme": "押すと飛び出す天才グッズ10選",
    "youtube": "https://youtube.com/shorts/IdztNf7r5TA",
