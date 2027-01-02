@@ -2,6 +2,482 @@
  "tag": "tensaiidea-22",
  "episodes": [
   {
+   "id": "episode-066",
+   "theme": "机の上で育つ天才グッズ10選",
+   "youtube": "https://youtube.com/shorts/OU-8vrbILhE",
+   "date": "2027-01-02",
+   "products": [
+    {
+     "name": "チアペット",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%83%81%E3%82%A2%E3%83%9A%E3%83%83%E3%83%88&tag=tensaiidea-22",
+     "image": "images/episode-066-01.jpg"
+    },
+    {
+     "name": "シーモンキー",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%82%B7%E3%83%BC%E3%83%A2%E3%83%B3%E3%82%AD%E3%83%BC&tag=tensaiidea-22",
+     "image": "images/episode-066-02.jpg"
+    },
+    {
+     "name": "魔法の桜の木",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E9%AD%94%E6%B3%95%E3%81%AE%E6%A1%9C%E3%81%AE%E6%9C%A8&tag=tensaiidea-22",
+     "image": "images/episode-066-03.jpg"
+    },
+    {
+     "name": "恐竜が孵る卵",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E6%81%90%E7%AB%9C%E3%81%8C%E5%AD%B5%E3%82%8B%E5%8D%B5&tag=tensaiidea-22",
+     "image": "images/episode-066-04.jpg"
+    },
+    {
+     "name": "クリスタル育成キット",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%AA%E3%82%B9%E3%82%BF%E3%83%AB%E8%82%B2%E6%88%90%E3%82%AD%E3%83%83%E3%83%88&tag=tensaiidea-22",
+     "image": "images/episode-066-05.jpg"
+    },
+    {
+     "name": "芽が出る鉛筆",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E8%8A%BD%E3%81%8C%E5%87%BA%E3%82%8B%E9%89%9B%E7%AD%86&tag=tensaiidea-22",
+     "image": "images/episode-066-06.jpg"
+    },
+    {
+     "name": "きのこ栽培キット",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%81%8D%E3%81%AE%E3%81%93%E6%A0%BD%E5%9F%B9%E3%82%AD%E3%83%83%E3%83%88&tag=tensaiidea-22",
+     "image": "images/episode-066-07.jpg"
+    },
+    {
+     "name": "エアプランツ",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%82%A8%E3%82%A2%E3%83%97%E3%83%A9%E3%83%B3%E3%83%84&tag=tensaiidea-22",
+     "image": "images/episode-066-08.jpg"
+    },
+    {
+     "name": "カプセルスポンジ",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB%E3%82%B9%E3%83%9D%E3%83%B3%E3%82%B8&tag=tensaiidea-22",
+     "image": "images/episode-066-09.jpg"
+    },
+    {
+     "name": "リトープス",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%83%AA%E3%83%88%E3%83%BC%E3%83%97%E3%82%B9&tag=tensaiidea-22",
+     "image": "images/episode-066-10.jpg"
+    }
+   ]
+  },
+  {
+   "id": "episode-065",
+   "theme": "知らない音が出る天才楽器10選",
+   "youtube": "https://youtube.com/shorts/oyOHL4s4GNk",
+   "date": "2027-01-02",
+   "products": [
+    {
+     "name": "明和電機 オタマトーン",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E6%98%8E%E5%92%8C%E9%9B%BB%E6%A9%9F%20%E3%82%AA%E3%82%BF%E3%83%9E%E3%83%88%E3%83%BC%E3%83%B3&tag=tensaiidea-22",
+     "image": "images/episode-065-01.jpg"
+    },
+    {
+     "name": "ONETONE タングドラム",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=ONETONE%20%E3%82%BF%E3%83%B3%E3%82%B0%E3%83%89%E3%83%A9%E3%83%A0&tag=tensaiidea-22",
+     "image": "images/episode-065-02.jpg"
+    },
+    {
+     "name": "スタイロフォン ポケットシンセ",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AD%E3%83%95%E3%82%A9%E3%83%B3%20%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%82%B7%E3%83%B3%E3%82%BB&tag=tensaiidea-22",
+     "image": "images/episode-065-03.jpg"
+    },
+    {
+     "name": "大人の科学 テルミンmini",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E5%A4%A7%E4%BA%BA%E3%81%AE%E7%A7%91%E5%AD%A6%20%E3%83%86%E3%83%AB%E3%83%9F%E3%83%B3mini&tag=tensaiidea-22",
+     "image": "images/episode-065-04.jpg"
+    },
+    {
+     "name": "レインスティック",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%83%AC%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF&tag=tensaiidea-22",
+     "image": "images/episode-065-05.jpg"
+    },
+    {
+     "name": "Remo サンダーチューブ",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=Remo%20%E3%82%B5%E3%83%B3%E3%83%80%E3%83%BC%E3%83%81%E3%83%A5%E3%83%BC%E3%83%96&tag=tensaiidea-22",
+     "image": "images/episode-065-06.jpg"
+    },
+    {
+     "name": "LP ビブラスラップ",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=LP%20%E3%83%93%E3%83%96%E3%83%A9%E3%82%B9%E3%83%A9%E3%83%83%E3%83%97&tag=tensaiidea-22",
+     "image": "images/episode-065-07.jpg"
+    },
+    {
+     "name": "アサラト パチカ",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%82%B5%E3%83%A9%E3%83%88%20%E3%83%91%E3%83%81%E3%82%AB&tag=tensaiidea-22",
+     "image": "images/episode-065-08.jpg"
+    },
+    {
+     "name": "LP フレクサトーン",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=LP%20%E3%83%95%E3%83%AC%E3%82%AF%E3%82%B5%E3%83%88%E3%83%BC%E3%83%B3&tag=tensaiidea-22",
+     "image": "images/episode-065-09.jpg"
+    },
+    {
+     "name": "シンギングボウル",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%82%B7%E3%83%B3%E3%82%AE%E3%83%B3%E3%82%B0%E3%83%9C%E3%82%A6%E3%83%AB&tag=tensaiidea-22",
+     "image": "images/episode-065-10.jpg"
+    }
+   ]
+  },
+  {
+   "id": "newidea-010",
+   "theme": "明日のAmazon初売り、福袋で外れない天才グッズ10選なのだ",
+   "youtube": "https://youtube.com/shorts/aDA-xhajpTg",
+   "date": "2027-01-02",
+   "products": [
+    {
+     "name": "CAZSTYK テンセグリティテーブル",
+     "asin": "B0DDKF96NC",
+     "url": "https://www.amazon.co.jp/dp/B0DDKF96NC?tag=tensaiidea-22",
+     "image": "images/newidea-010-01.jpg"
+    },
+    {
+     "name": "LOVUMMOR ブックランプ",
+     "asin": "B0CD22G1DF",
+     "url": "https://www.amazon.co.jp/dp/B0CD22G1DF?tag=tensaiidea-22",
+     "image": "images/newidea-010-02.jpg"
+    },
+    {
+     "name": "茶谷産業 マグネティックアート砂時計",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E8%8C%B6%E8%B0%B7%E7%94%A3%E6%A5%AD%20%E3%83%9E%E3%82%B0%E3%83%8D%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%82%A2%E3%83%BC%E3%83%88%E7%A0%82%E6%99%82%E8%A8%88&tag=tensaiidea-22",
+     "image": "images/newidea-010-03.jpg"
+    },
+    {
+     "name": "Kinnng サンドピクチャー",
+     "asin": "B09WQY1FV5",
+     "url": "https://www.amazon.co.jp/dp/B09WQY1FV5?tag=tensaiidea-22",
+     "image": "images/newidea-010-04.jpg"
+    },
+    {
+     "name": "茶谷産業 ニュートンのゆりかご",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E8%8C%B6%E8%B0%B7%E7%94%A3%E6%A5%AD%20%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%88%E3%83%B3%E3%81%AE%E3%82%86%E3%82%8A%E3%81%8B%E3%81%94&tag=tensaiidea-22",
+     "image": "images/newidea-010-05.jpg"
+    },
+    {
+     "name": "ガリレオ温度計＆ストームグラス",
+     "asin": "B0D7PXTK87",
+     "url": "https://www.amazon.co.jp/dp/B0D7PXTK87?tag=tensaiidea-22",
+     "image": "images/newidea-010-06.jpg"
+    },
+    {
+     "name": "貝印 ぐるりんパイナップルカッター",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E8%B2%9D%E5%8D%B0%20%E3%81%90%E3%82%8B%E3%82%8A%E3%82%93%E3%83%91%E3%82%A4%E3%83%8A%E3%83%83%E3%83%97%E3%83%AB%E3%82%AB%E3%83%83%E3%82%BF%E3%83%BC&tag=tensaiidea-22",
+     "image": "images/newidea-010-07.jpg"
+    },
+    {
+     "name": "ミドリ安全 フラットメット2",
+     "asin": "B091L2MMD4",
+     "url": "https://www.amazon.co.jp/dp/B091L2MMD4?tag=tensaiidea-22",
+     "image": "images/newidea-010-08.jpg"
+    },
+    {
+     "name": "ライクイット 俺の丸氷",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%83%A9%E3%82%A4%E3%82%AF%E3%82%A4%E3%83%83%E3%83%88%20%E4%BF%BA%E3%81%AE%E4%B8%B8%E6%B0%B7&tag=tensaiidea-22",
+     "image": "images/newidea-010-09.jpg"
+    },
+    {
+     "name": "Dfyiq 逆さワイングラス",
+     "asin": "B0FMP231ZL",
+     "url": "https://www.amazon.co.jp/dp/B0FMP231ZL?tag=tensaiidea-22",
+     "image": "images/newidea-010-10.jpg"
+    }
+   ]
+  },
+  {
+   "id": "episode-064",
+   "theme": "開くと飛び出す天才しかけ絵本10選",
+   "youtube": "https://youtube.com/shorts/WEjMhV5Iz-Y",
+   "date": "2027-01-02",
+   "products": [
+    {
+     "name": "不思議の国のアリス しかけ絵本",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E4%B8%8D%E6%80%9D%E8%AD%B0%E3%81%AE%E5%9B%BD%E3%81%AE%E3%82%A2%E3%83%AA%E3%82%B9%20%E3%81%97%E3%81%8B%E3%81%91%E7%B5%B5%E6%9C%AC&tag=tensaiidea-22",
+     "image": "images/episode-064-01.jpg"
+    },
+    {
+     "name": "オズの魔法使い しかけ絵本",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%82%AA%E3%82%BA%E3%81%AE%E9%AD%94%E6%B3%95%E4%BD%BF%E3%81%84%20%E3%81%97%E3%81%8B%E3%81%91%E7%B5%B5%E6%9C%AC&tag=tensaiidea-22",
+     "image": "images/episode-064-02.jpg"
+    },
+    {
+     "name": "美女と野獣 しかけ絵本",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E7%BE%8E%E5%A5%B3%E3%81%A8%E9%87%8E%E7%8D%A3%20%E3%81%97%E3%81%8B%E3%81%91%E7%B5%B5%E6%9C%AC&tag=tensaiidea-22",
+     "image": "images/episode-064-03.jpg"
+    },
+    {
+     "name": "恐竜時代 しかけ絵本",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E6%81%90%E7%AB%9C%E6%99%82%E4%BB%A3%20%E3%81%97%E3%81%8B%E3%81%91%E7%B5%B5%E6%9C%AC&tag=tensaiidea-22",
+     "image": "images/episode-064-04.jpg"
+    },
+    {
+     "name": "冬ものがたり しかけ絵本",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E5%86%AC%E3%82%82%E3%81%AE%E3%81%8C%E3%81%9F%E3%82%8A%20%E3%81%97%E3%81%8B%E3%81%91%E7%B5%B5%E6%9C%AC&tag=tensaiidea-22",
+     "image": "images/episode-064-05.jpg"
+    },
+    {
+     "name": "ビリーブ しかけ絵本",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%83%93%E3%83%AA%E3%83%BC%E3%83%96%20%E3%81%97%E3%81%8B%E3%81%91%E7%B5%B5%E6%9C%AC&tag=tensaiidea-22",
+     "image": "images/episode-064-06.jpg"
+    },
+    {
+     "name": "スター・ウォーズ ポップアップ銀河ガイド",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BA%20%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E9%8A%80%E6%B2%B3%E3%82%AC%E3%82%A4%E3%83%89&tag=tensaiidea-22",
+     "image": "images/episode-064-07.jpg"
+    },
+    {
+     "name": "どうなってるの？からだのなか",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%81%A9%E3%81%86%E3%81%AA%E3%81%A3%E3%81%A6%E3%82%8B%E3%81%AE%EF%BC%9F%E3%81%8B%E3%82%89%E3%81%A0%E3%81%AE%E3%81%AA%E3%81%8B&tag=tensaiidea-22",
+     "image": "images/episode-064-08.jpg"
+    },
+    {
+     "name": "ダイナソー しかけ絵本",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%83%80%E3%82%A4%E3%83%8A%E3%82%BD%E3%83%BC%20%E3%81%97%E3%81%8B%E3%81%91%E7%B5%B5%E6%9C%AC&tag=tensaiidea-22",
+     "image": "images/episode-064-09.jpg"
+    },
+    {
+     "name": "ナイト・ビフォー・クリスマス",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%83%8A%E3%82%A4%E3%83%88%E3%83%BB%E3%83%93%E3%83%95%E3%82%A9%E3%83%BC%E3%83%BB%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9&tag=tensaiidea-22",
+     "image": "images/episode-064-10.jpg"
+    }
+   ]
+  },
+  {
+   "id": "episode-063",
+   "theme": "金属の板が立体になる天才パズル10選",
+   "youtube": "https://youtube.com/shorts/sa-wakCuLcU",
+   "date": "2027-01-02",
+   "products": [
+    {
+     "name": "Piececool 五重塔",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=Piececool%20%E4%BA%94%E9%87%8D%E5%A1%94&tag=tensaiidea-22",
+     "image": "images/episode-063-01.jpg"
+    },
+    {
+     "name": "Piececool 姫路城",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=Piececool%20%E5%A7%AB%E8%B7%AF%E5%9F%8E&tag=tensaiidea-22",
+     "image": "images/episode-063-02.jpg"
+    },
+    {
+     "name": "Piececool フライング・ダッチマン",
+     "asin": "B09YT1YSKB",
+     "url": "https://www.amazon.co.jp/dp/B09YT1YSKB?tag=tensaiidea-22",
+     "image": "images/episode-063-03.jpg"
+    },
+    {
+     "name": "Piececool タイタニック号",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=Piececool%20%E3%82%BF%E3%82%A4%E3%82%BF%E3%83%8B%E3%83%83%E3%82%AF%E5%8F%B7&tag=tensaiidea-22",
+     "image": "images/episode-063-04.jpg"
+    },
+    {
+     "name": "Piececool ノートルダム大聖堂",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=Piececool%20%E3%83%8E%E3%83%BC%E3%83%88%E3%83%AB%E3%83%80%E3%83%A0%E5%A4%A7%E8%81%96%E5%A0%82&tag=tensaiidea-22",
+     "image": "images/episode-063-05.jpg"
+    },
+    {
+     "name": "Piececool 宇宙飛行士",
+     "asin": "B0D1QTXZWJ",
+     "url": "https://www.amazon.co.jp/dp/B0D1QTXZWJ?tag=tensaiidea-22",
+     "image": "images/episode-063-06.jpg"
+    },
+    {
+     "name": "Piececool エッフェル塔",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=Piececool%20%E3%82%A8%E3%83%83%E3%83%95%E3%82%A7%E3%83%AB%E5%A1%94&tag=tensaiidea-22",
+     "image": "images/episode-063-07.jpg"
+    },
+    {
+     "name": "Piececool 金閣寺",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=Piececool%20%E9%87%91%E9%96%A3%E5%AF%BA&tag=tensaiidea-22",
+     "image": "images/episode-063-08.jpg"
+    },
+    {
+     "name": "Piececool 凱旋門",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=Piececool%20%E5%87%B1%E6%97%8B%E9%96%80&tag=tensaiidea-22",
+     "image": "images/episode-063-09.jpg"
+    },
+    {
+     "name": "Piececool メリーゴーラウンド",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=Piececool%20%E3%83%A1%E3%83%AA%E3%83%BC%E3%82%B4%E3%83%BC%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89&tag=tensaiidea-22",
+     "image": "images/episode-063-10.jpg"
+    }
+   ]
+  },
+  {
+   "id": "episode-062",
+   "theme": "木の板が本物になる天才からくり10選",
+   "youtube": "https://youtube.com/shorts/nyK_rawuNKc",
+   "date": "2027-01-02",
+   "products": [
+    {
+     "name": "ROKR バイタスコープ 木製映写機",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=ROKR%20%E3%83%90%E3%82%A4%E3%82%BF%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%97%20%E6%9C%A8%E8%A3%BD%E6%98%A0%E5%86%99%E6%A9%9F&tag=tensaiidea-22",
+     "image": "images/episode-062-01.jpg"
+    },
+    {
+     "name": "ROKR クラシック 木製蓄音機",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=ROKR%20%E3%82%AF%E3%83%A9%E3%82%B7%E3%83%83%E3%82%AF%20%E6%9C%A8%E8%A3%BD%E8%93%84%E9%9F%B3%E6%A9%9F&tag=tensaiidea-22",
+     "image": "images/episode-062-02.jpg"
+    },
+    {
+     "name": "ROKR 木製ピンボール台",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=ROKR%20%E6%9C%A8%E8%A3%BD%E3%83%94%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E5%8F%B0&tag=tensaiidea-22",
+     "image": "images/episode-062-03.jpg"
+    },
+    {
+     "name": "ROKR マーブルナイトシティ",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=ROKR%20%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB%E3%83%8A%E3%82%A4%E3%83%88%E3%82%B7%E3%83%86%E3%82%A3&tag=tensaiidea-22",
+     "image": "images/episode-062-04.jpg"
+    },
+    {
+     "name": "ROKR メカニカルタイプライター",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=ROKR%20%E3%83%A1%E3%82%AB%E3%83%8B%E3%82%AB%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%97%E3%83%A9%E3%82%A4%E3%82%BF%E3%83%BC&tag=tensaiidea-22",
+     "image": "images/episode-062-05.jpg"
+    },
+    {
+     "name": "ROKR フクロウ 木製掛け時計",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=ROKR%20%E3%83%95%E3%82%AF%E3%83%AD%E3%82%A6%20%E6%9C%A8%E8%A3%BD%E6%8E%9B%E3%81%91%E6%99%82%E8%A8%88&tag=tensaiidea-22",
+     "image": "images/episode-062-06.jpg"
+    },
+    {
+     "name": "ROKR 木製惑星儀オーラリー",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=ROKR%20%E6%9C%A8%E8%A3%BD%E6%83%91%E6%98%9F%E5%84%80%E3%82%AA%E3%83%BC%E3%83%A9%E3%83%AA%E3%83%BC&tag=tensaiidea-22",
+     "image": "images/episode-062-07.jpg"
+    },
+    {
+     "name": "ROKR 光る木製地球儀",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=ROKR%20%E5%85%89%E3%82%8B%E6%9C%A8%E8%A3%BD%E5%9C%B0%E7%90%83%E5%84%80&tag=tensaiidea-22",
+     "image": "images/episode-062-08.jpg"
+    },
+    {
+     "name": "ROKR 木製万年カレンダー",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=ROKR%20%E6%9C%A8%E8%A3%BD%E4%B8%87%E5%B9%B4%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC&tag=tensaiidea-22",
+     "image": "images/episode-062-09.jpg"
+    },
+    {
+     "name": "ROKR クラシック 木製印刷機",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=ROKR%20%E3%82%AF%E3%83%A9%E3%82%B7%E3%83%83%E3%82%AF%20%E6%9C%A8%E8%A3%BD%E5%8D%B0%E5%88%B7%E6%A9%9F&tag=tensaiidea-22",
+     "image": "images/episode-062-10.jpg"
+    }
+   ]
+  },
+  {
+   "id": "episode-061",
+   "theme": "外せないのに天才な知恵の輪10選",
+   "youtube": "https://youtube.com/shorts/8BMkVCwQu_0",
+   "date": "2027-01-02",
+   "products": [
+    {
+     "name": "ハナヤマ はずる キャスト ABC",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%83%8F%E3%83%8A%E3%83%A4%E3%83%9E%20%E3%81%AF%E3%81%9A%E3%82%8B%20%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88%20ABC&tag=tensaiidea-22",
+     "image": "images/episode-061-01.jpg"
+    },
+    {
+     "name": "ハナヤマ はずる キャスト G&G",
+     "asin": "B01G1P2SD4",
+     "url": "https://www.amazon.co.jp/dp/B01G1P2SD4?tag=tensaiidea-22",
+     "image": "images/episode-061-02.jpg"
+    },
+    {
+     "name": "ハナヤマ はずる キャスト ギャラクシー",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%83%8F%E3%83%8A%E3%83%A4%E3%83%9E%20%E3%81%AF%E3%81%9A%E3%82%8B%20%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88%20%E3%82%AE%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%BC&tag=tensaiidea-22",
+     "image": "images/episode-061-03.jpg"
+    },
+    {
+     "name": "ハナヤマ はずる キャスト アローズ",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%83%8F%E3%83%8A%E3%83%A4%E3%83%9E%20%E3%81%AF%E3%81%9A%E3%82%8B%20%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88%20%E3%82%A2%E3%83%AD%E3%83%BC%E3%82%BA&tag=tensaiidea-22",
+     "image": "images/episode-061-04.jpg"
+    },
+    {
+     "name": "ハナヤマ はずる キャスト ヘキサゴン",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%83%8F%E3%83%8A%E3%83%A4%E3%83%9E%20%E3%81%AF%E3%81%9A%E3%82%8B%20%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88%20%E3%83%98%E3%82%AD%E3%82%B5%E3%82%B4%E3%83%B3&tag=tensaiidea-22",
+     "image": "images/episode-061-05.jpg"
+    },
+    {
+     "name": "ハナヤマ はずる キャスト デビル",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%83%8F%E3%83%8A%E3%83%A4%E3%83%9E%20%E3%81%AF%E3%81%9A%E3%82%8B%20%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88%20%E3%83%87%E3%83%93%E3%83%AB&tag=tensaiidea-22",
+     "image": "images/episode-061-06.jpg"
+    },
+    {
+     "name": "ハナヤマ はずる キャスト アムール",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%83%8F%E3%83%8A%E3%83%A4%E3%83%9E%20%E3%81%AF%E3%81%9A%E3%82%8B%20%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88%20%E3%82%A2%E3%83%A0%E3%83%BC%E3%83%AB&tag=tensaiidea-22",
+     "image": "images/episode-061-07.jpg"
+    },
+    {
+     "name": "ハナヤマ はずる キャスト チェーン",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%83%8F%E3%83%8A%E3%83%A4%E3%83%9E%20%E3%81%AF%E3%81%9A%E3%82%8B%20%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88%20%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3&tag=tensaiidea-22",
+     "image": "images/episode-061-08.jpg"
+    },
+    {
+     "name": "ハナヤマ はずる キャスト チューブ",
+     "asin": "B0BC3SZKKN",
+     "url": "https://www.amazon.co.jp/dp/B0BC3SZKKN?tag=tensaiidea-22",
+     "image": "images/episode-061-09.jpg"
+    },
+    {
+     "name": "ハナヤマ はずる キャスト エニグマ",
+     "asin": null,
+     "url": "https://www.amazon.co.jp/s?k=%E3%83%8F%E3%83%8A%E3%83%A4%E3%83%9E%20%E3%81%AF%E3%81%9A%E3%82%8B%20%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88%20%E3%82%A8%E3%83%8B%E3%82%B0%E3%83%9E&tag=tensaiidea-22",
+     "image": "images/episode-061-10.jpg"
+    }
+   ]
+  },
+  {
    "id": "episode-060",
    "theme": "目の前で消える天才マジック10選",
    "youtube": "https://youtube.com/shorts/99yKRfQ2PeQ",
